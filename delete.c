@@ -28,7 +28,7 @@ void delete_account(ACC **ptr)
                 return;
             }
 
-            printf("\t\t\nName: %s\n", temp->name);
+            printf("\t\tName: %s\n", temp->name);
             printf("\t\tBalance: %.2lf\n", temp->balance);
 
             printf("\t\tConfirm deletion (Y/N): ");
